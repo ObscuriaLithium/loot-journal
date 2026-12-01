@@ -1,0 +1,75 @@
+{
+  "display_name": "Classic",
+  "description": "The default style of the mod, combining clarity and subtle visual effects.",
+  "layout": {
+    "padding_x": 8,
+    "padding_y": -1
+  },
+  "variables": {
+    "name_color": "#FFFFFFFF",
+    "pickup_count_color": "#FFAAAAAA",
+    "total_count_color": "#FFAAAAAA"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      "texture": "loot_journal:textures/gui/panel_classic.png",
+      "size": [64, 64],
+      "region": [0, 0, 64, 12],
+      "slice": 6
+    },
+    "banner": {
+      "type": "texture",
+      "texture": "loot_journal:textures/gui/panel_classic.png",
+      "size": [64, 64],
+      "region": [0, 12, 64, 10],
+      "pivot": [12, 5]
+    },
+    "icon": {
+      "padding": [6, 0]
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "banner": {
+          "region": [0, 42, 64, 10]
+        },
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "rare"
+      },
+      "style": {
+        "banner": {
+          "region": [0, 32, 64, 10]
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "uncommon"
+      },
+      "style": {
+        "banner": {
+          "region": [0, 22, 64, 10]
+        }
+      }
+    }
+  ]
+}

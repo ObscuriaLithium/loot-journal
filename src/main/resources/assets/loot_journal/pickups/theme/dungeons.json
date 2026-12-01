@@ -1,0 +1,43 @@
+{
+  "display_name": "Minecraft Dungeons",
+  "description": "Based on the bold and stylized visuals of Minecraft Dungeons.",
+  "layout": {
+    "margin": 1,
+    "padding_x": 6,
+    "padding_y": 3
+  },
+  "variables": {
+    "name_color": "#FFFDFDFD",
+    "pickup_count_color": "#FF7DCA76",
+    "total_count_color": "#FFFBCF77"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      "texture": "loot_journal:textures/gui/panel_dungeons.png",
+      "size": [16, 16],
+      "region": [0, 0, 16, 16],
+      "slice": 5
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    }
+  ]
+}

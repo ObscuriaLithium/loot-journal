@@ -1,0 +1,38 @@
+{
+  "display_name": "Minimal",
+  "description": "A clean and unobtrusive style with flat, semi-transparent backgrounds.",
+  "layout": {
+    "margin": 1,
+    "padding_left": 4,
+    "padding_right": 8
+  },
+  "variables": {
+    "panel_color": "#80000000",
+    "name_color": "#FFFFFFFF",
+    "pickup_count_color": "#FFAAAAAA",
+    "total_count_color": "#FFAAAAAA"
+  },
+  "base": {
+    "panel": { "type": "fill", "color": "$panel_color" }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    }
+  ]
+}

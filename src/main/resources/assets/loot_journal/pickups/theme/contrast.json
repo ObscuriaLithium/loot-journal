@@ -1,0 +1,43 @@
+{
+  "display_name": "High Contrast",
+  "description": "Sharper, more contrasting elements for easy visibility.",
+  "layout": {
+    "margin": 1,
+    "padding_left": 4,
+    "padding_right": 8
+  },
+  "variables": {
+    "name_color": "#FFFFFFFF",
+    "pickup_count_color": "#FFC089FF",
+    "total_count_color": "#FF00FFE0"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      "texture": "loot_journal:textures/gui/panel_contrast.png",
+      "size": [16, 16],
+      "region": [0, 0, 16, 16],
+      "slice": 5
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    }
+  ]
+}

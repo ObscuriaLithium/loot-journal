@@ -1,0 +1,43 @@
+{
+  "display_name": "Tooltip",
+  "description": "Styled to match Minecraft tooltips, with a familiar bordered background.",
+  "layout": {
+    "margin": 1,
+    "padding_x": 6,
+    "padding_y": 2
+  },
+  "variables": {
+    "name_color": "#FFFFFFFF",
+    "pickup_count_color": "#FFAAAAAA",
+    "total_count_color": "#FF555555"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      "texture": "loot_journal:textures/gui/panel_tooltip.png",
+      "size": [16, 16],
+      "region": [0, 0, 16, 16],
+      "slice": 5
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    }
+  ]
+}

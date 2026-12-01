@@ -1,0 +1,49 @@
+{
+  "display_name": "Minecraft Java",
+  "description": "Mimics the look and feel of Minecraft: Java Edition interfaces.",
+  "layout": {
+    "margin": 1,
+    "padding_x": 6,
+    "padding_y": 3
+  },
+  "variables": {
+    "name_color": "#FFFFFFFF",
+    "pickup_count_color": "#FFAAAAAA",
+    "total_count_color": "#FF555555"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      //? 1.20.1 {
+      /*"texture": "textures/gui/container/inventory.png",
+      "size": [256, 256],
+      "region": [141, 166, 24, 24],
+	  *///?} else {
+	  "texture": "textures/gui/sprites/hud/effect_background.png",
+	  "size": [24, 24],
+	  "region": [0, 0, 24, 24],
+	  //?}
+      "slice": 5
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": {
+          "effect": "xp_glow"
+        }
+      }
+    },
+    {
+      "when": {
+        "rarity": "epic"
+      },
+      "style": {
+        "icon": {
+          "effect": "epic_glow"
+        }
+      }
+    }
+  ]
+}

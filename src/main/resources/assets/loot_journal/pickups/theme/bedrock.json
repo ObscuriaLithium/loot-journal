@@ -1,0 +1,42 @@
+{
+  "display_name": "Minecraft Bedrock",
+  "description": "Inspired by the clean and modern UI of Minecraft: Bedrock Edition.",
+  "layout": {
+    "margin": 1,
+    "padding_x": 6,
+    "padding_top": 2,
+    "padding_bottom": 4
+  },
+  "variables": {
+    "name_color": "#FF1B1B1E",
+    "pickup_count_color": "#FFBC6B00",
+    "total_count_color": "#FF555555"
+  },
+  "base": {
+    "panel": {
+      "type": "nine_sliced",
+      "texture": "loot_journal:textures/gui/panel_bedrock.png",
+      "size": [16, 16],
+      "region": [0, 0, 16, 16],
+      "slice": 5
+    },
+    "text": {
+      "drop_shadow": false,
+      "ignore_formatting": true
+    }
+  },
+  "rules": [
+    {
+      "when": "xp",
+      "style": {
+        "icon": { "effect": "xp_glow" }
+      }
+    },
+    {
+      "when": { "rarity": "epic" },
+      "style": {
+        "icon": { "effect": "epic_glow" }
+      }
+    }
+  ]
+}
