@@ -13,10 +13,18 @@ object LootJournalApi {
 	 *
 	 * @param player the player to notify
 	 * @param stack the picked-up item stack
+	 * @param sourceEntityId id of the item entity the stack was taken from. When the pickup is also reported by
+	 * the vanilla take-item packet for this entity, the client shows only one notification.
+	 * Leave it at the default if the pickup has no (or no vanilla-reported) item entity.
 	 */
 	@JvmStatic
-	fun sendItemPicked(player: ServerPlayer, stack: ItemStack) {
-		FragmentumNetworking.sendTo(player, ClientboundItemPickedPayload(stack))
+	@JvmOverloads
+	fun sendItemPicked(
+		player: ServerPlayer,
+		stack: ItemStack,
+		sourceEntityId: Int = ClientboundItemPickedPayload.NO_ENTITY
+	) {
+		FragmentumNetworking.sendTo(player, ClientboundItemPickedPayload(stack, sourceEntityId))
 	}
 
 	/**

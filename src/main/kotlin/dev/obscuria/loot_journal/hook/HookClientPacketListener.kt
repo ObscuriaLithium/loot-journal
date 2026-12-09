@@ -1,7 +1,9 @@
 package dev.obscuria.loot_journal.hook
 
+import dev.obscuria.loot_journal.api.LootJournalClientApi
 import dev.obscuria.loot_journal.api.LootJournalClientApi.notifyItemPicked
 import dev.obscuria.loot_journal.api.LootJournalClientApi.notifyXpPicked
+import dev.obscuria.loot_journal.client.HandledPickups
 import dev.obscuria.loot_journal.config.ClientConfig
 import net.minecraft.client.multiplayer.ClientLevel
 import net.minecraft.client.player.AbstractClientPlayer
@@ -19,7 +21,10 @@ internal object HookClientPacketListener {
 		if (!ClientConfig.ENABLE_LOOT_JOURNAL.get()) return
 		val player = level.getEntity(packet.playerId) as? AbstractClientPlayer ?: return
 		when (val entity = level.getEntity(packet.itemId)) {
-			is ItemEntity -> notifyItemPicked(player, entity.item.copyWithCount(packet.amount))
+			is ItemEntity -> {
+				if (LootJournalClientApi.isLocalPlayer(player) && HandledPickups.consume(entity.id)) return
+				notifyItemPicked(player, entity.item.copyWithCount(packet.amount))
+			}
 			is ExperienceOrb -> notifyXpPicked(player, entity.value)
 		}
 	}

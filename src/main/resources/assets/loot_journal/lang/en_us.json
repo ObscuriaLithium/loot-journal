@@ -37,6 +37,8 @@
   "config.loot_journal.option.show_overflow_pickups.desc": "Shows a combined pickup when too many items are collected at once.",
   "config.loot_journal.option.abbreviate_numbers": "Abbreviate Numbers",
   "config.loot_journal.option.abbreviate_numbers.desc": "Shortens large numbers (e.g., 1000 → 1K).",
+  "config.loot_journal.option.ignore_server_pickups": "Ignore Server Pickups",
+  "config.loot_journal.option.ignore_server_pickups.desc": "If the server has Loot Journal installed, it reports exact pickup amounts (partial pickups, backpacks). Enable this to ignore those reports and rely only on what the client can see. Use it if the same pickup is ever shown twice.",
   "config.loot_journal.option.merge_mode": "Merge Mode",
   "config.loot_journal.option.merge_mode.desc": "Determines how pickup entries are combined together.\n\n§fTYPE_NAMED§7 – merges items by type, but items with custom names are never merged.\n\n§fTYPE§7 – merges items by type, ignoring NBT and custom names.\n\n§fSTRICT§7 – merges only identical items, including NBT.\n\n§fNONE§7 – disables merging. Every pickup is shown separately.",
   "config.loot_journal.option.stacking_mode": "Stacking Mode",

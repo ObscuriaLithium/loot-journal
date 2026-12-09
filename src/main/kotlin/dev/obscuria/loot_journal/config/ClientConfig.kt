@@ -21,6 +21,7 @@ object ClientConfig {
 	val SHOW_XP_PICKUPS: Configurable<Boolean>
 	val SHOW_OVERFLOW_PICKUPS: Configurable<Boolean>
 	val ABBREVIATE_NUMBERS: Configurable<Boolean>
+	val IGNORE_SERVER_PICKUPS: Configurable<Boolean>
 	val MERGE_MODE: Configurable<MergeMode>
 	val STACKING_MODE: Configurable<StackingMode>
 	val MAX_NAME_WIDTH: Configurable<Int>
@@ -75,7 +76,7 @@ object ClientConfig {
 	val MOD_ID_BLACKLIST: Configurable<List<String>>
 	val MOD_ID_WHITELIST: Configurable<List<String>>
 
-	val VALUES: Set<Configurable<*>>
+	internal val VALUES: Set<Configurable<*>>
 
 	init {
 		val builder = ConfigBuilder.create("obscuria/loot_journal-client.toml")
@@ -99,6 +100,7 @@ object ClientConfig {
 		SHOW_XP_PICKUPS = builder.defineBool("show_xp_pickups", true)
 		SHOW_OVERFLOW_PICKUPS = builder.defineBool("show_overflow_pickups", true)
 		ABBREVIATE_NUMBERS = builder.defineBool("abbreviate_numbers", true)
+		IGNORE_SERVER_PICKUPS = builder.defineBool("ignore_server_pickups", false)
 		MERGE_MODE = builder.defineEnum("merge_mode", MergeMode.TYPE_NAMED)
 		STACKING_MODE = builder.defineEnum("stacking_mode", StackingMode.SMOOTH_FLOW)
 		MAX_NAME_WIDTH = builder.defineInt("max_name_width", 100, 0, 500)
