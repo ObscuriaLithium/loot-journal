@@ -2,8 +2,8 @@ package dev.obscuria.loot_journal.platform.forge;
 
 //? forge {
 /*import dev.obscuria.loot_journal.LootJournalClient;
+import dev.obscuria.loot_journal.client.gui.ConfigScreen;
 import dev.obscuria.loot_journal.client.renderer.PickupOverlay;
-import dev.obscuria.loot_journal.config.ConfigScreenBuilder;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraftforge.client.ConfigScreenHandler;
 import net.minecraftforge.client.event.RegisterGuiOverlaysEvent;
@@ -24,7 +24,7 @@ public final class ForgeClientEntrypoint {
 	}
 
 	private static ConfigScreenHandler.ConfigScreenFactory configScreenFactory() {
-		return new ConfigScreenHandler.ConfigScreenFactory((client, parent) -> ConfigScreenBuilder.INSTANCE.create(parent));
+		return new ConfigScreenHandler.ConfigScreenFactory((client, parent) -> ConfigScreen.INSTANCE.create(parent));
 	}
 
 	private static void registerGuiOverlays(RegisterGuiOverlaysEvent event) {

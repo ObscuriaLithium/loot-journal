@@ -4,7 +4,7 @@ package dev.obscuria.loot_journal.platform.neoforge;
 import dev.obscuria.loot_journal.LootJournal;
 import dev.obscuria.loot_journal.LootJournalClient;
 import dev.obscuria.loot_journal.client.renderer.PickupOverlay;
-import dev.obscuria.loot_journal.config.ConfigScreenBuilder;
+import dev.obscuria.loot_journal.client.gui.ConfigScreen;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
@@ -28,7 +28,7 @@ public class NeoforgeClientEntrypoint {
 	}
 
 	private static Screen createConfigScreen(ModContainer container, Screen parent) {
-		return ConfigScreenBuilder.INSTANCE.create(parent);
+		return ConfigScreen.INSTANCE.create(parent);
 	}
 
 	private static void registerGuiLayers(RegisterGuiLayersEvent event) {
