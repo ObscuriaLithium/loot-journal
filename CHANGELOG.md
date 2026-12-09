@@ -1,3 +1,12 @@
+## [7.1.0] - 2026-12-09
+
+* Loot Journal can now optionally be installed on a **server**. Players then see the exact number of items they picked up, even when only part of a stack fits into their inventory. Without the mod on the server, everything works as before
+* Added **backpack support** (Forge and NeoForge): items that go straight into a backpack from another mod are now shown too
+* Added a server config to turn either of these off
+* Added the **Ignore Server Pickups** client option, in case a pickup is ever shown twice
+* **API:** `LootJournalApi.sendItemPicked` has a new optional `sourceEntityId` parameter, which prevents a duplicate notification when the same pickup is also reported by vanilla
+* The pickup network packet has changed, so the client and server must run the **same Loot Journal version**
+
 ## [7.0.0] - 2026-11-30
 
 * Migrated to Stonecutter + Kotlin, merging the 1.20.1 and 1.21.1 codebases into a unified codebase. **Both versions will now receive updates simultaneously**

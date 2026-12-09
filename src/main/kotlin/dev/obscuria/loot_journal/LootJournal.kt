@@ -11,7 +11,7 @@ import org.slf4j.LoggerFactory
 object LootJournal {
 
 	const val MOD_ID: String = /*$ mod_id*/ "loot_journal";
-	const val MOD_VERSION: String = /*$ mod_version*/ "7.0.0";
+	const val MOD_VERSION: String = /*$ mod_version*/ "7.1.0";
 	const val MOD_FRIENDLY_NAME: String = /*$ mod_name*/ "Loot Journal";
 	val LOGGER: Logger = LoggerFactory.getLogger(MOD_ID)
 
